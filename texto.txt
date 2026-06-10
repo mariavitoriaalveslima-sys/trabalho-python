@@ -1,0 +1,5 @@
+Python é uma linguagem de programação muito utilizada.
+
+Ela permite automatizar tarefas e analisar dados.
+
+O aprendizado de Python é importante para profissionais de tecnologia.
